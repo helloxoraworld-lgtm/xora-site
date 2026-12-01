@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>電気積算オートシート — 拾った数量を入れるだけで内訳書まで — XORA</title>
+<meta name="description" content="電気設備の拾い数量（EM-CEケーブル・スイッチ・コンセント）を入れると、国交省 令和8年 標準歩掛と47都道府県の電工労務単価で材料費・労務費・複合単価・内訳書が自動で出るExcel。買い切り¥29,800（税込）。体験版無料。">
+<link rel="canonical" href="https://helloxoraworld-lgtm.github.io/xora-site/sekisan-tool/">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="XORA">
+<meta property="og:title" content="電気積算オートシート（国交省 令和8年 標準歩掛 収録）">
+<meta property="og:url" content="https://helloxoraworld-lgtm.github.io/xora-site/sekisan-tool/">
+<meta property="og:locale" content="ja_JP">
+<style>
+:root {
+  --xora-human: #D9A441;
+  --xora-white: #F3F0E8;
+  --xora-ai: #21C7C7;
+  --xora-obsidian: #03080F;
+  --xora-text-strong: rgba(243, 240, 232, 0.96);
+  --xora-text-body: rgba(243, 240, 232, 0.78);
+  --xora-text-muted: rgba(243, 240, 232, 0.56);
+  --xora-border: rgba(243, 240, 232, 0.18);
+  --font-sans: -apple-system, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--xora-obsidian);
+  color: var(--xora-text-body);
+  font-family: var(--font-sans);
+  line-height: 1.7;
+  min-height: 100vh;
+}
+a { color: var(--xora-ai); text-decoration: none; }
+a:hover { text-decoration: underline; }
+header {
+  border-bottom: 1px solid rgba(243, 240, 232, 0.08);
+  padding: 20px 24px;
+}
+header .inner, main, footer .inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.brand {
+  color: var(--xora-white);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+.brand:hover { text-decoration: none; color: var(--xora-white); }
+main { padding: 48px 24px 80px; }
+.eyebrow {
+  color: var(--xora-human);
+  letter-spacing: 0.14em;
+  font-size: 12px;
+  margin: 0 0 16px;
+}
+h1 {
+  color: var(--xora-text-strong);
+  font-size: clamp(1.6rem, 4vw, 2.15rem);
+  line-height: 1.35;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+.lead { font-size: 1.05rem; margin: 0 0 28px; }
+.cta {
+  display: inline-block;
+  background: var(--xora-human);
+  color: #160e00;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 2px;
+  text-decoration: none;
+}
+.cta:hover { text-decoration: none; filter: brightness(1.05); }
+.note { color: var(--xora-text-muted); font-size: 0.9rem; margin: 12px 0 0; }
+section { margin-top: 56px; }
+h2 {
+  color: var(--xora-text-strong);
+  font-size: 1.2rem;
+  margin: 0 0 16px;
+  font-weight: 600;
+}
+ul { margin: 0; padding: 0 0 0 1.15em; }
+li { margin: 0 0 8px; }
+.price {
+  border: 1px solid var(--xora-border);
+  padding: 20px 22px;
+  margin: 0 0 16px;
+}
+.price strong {
+  display: block;
+  color: var(--xora-text-strong);
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+.disclaimer {
+  border-top: 1px solid var(--xora-border);
+  margin-top: 64px;
+  padding-top: 24px;
+  color: var(--xora-text-muted);
+  font-size: 0.88rem;
+}
+footer {
+  border-top: 1px solid rgba(243, 240, 232, 0.08);
+  padding: 24px;
+  color: var(--xora-text-muted);
+  font-size: 0.88rem;
+}
+footer a { color: var(--xora-text-body); }
+
+.price{color:var(--xora-white);font-size:1.6rem;font-weight:700}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:700;margin:6px 8px 6px 0}
+.btn-pay{background:var(--xora-human);color:#03080F}
+.btn-pay[aria-disabled=true]{background:#555;color:#ddd;cursor:not-allowed}
+.btn-free{border:1px solid var(--xora-ai);color:var(--xora-ai)}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{border-bottom:1px solid var(--xora-border);padding:.6em .5em;text-align:left;vertical-align:top}
+th{color:var(--xora-text-strong);font-weight:600}
+.note{color:var(--xora-text-muted);font-size:.9rem}
+h2{color:var(--xora-text-strong);font-size:1.2rem;margin-top:2.2em}
+</style>
+</head>
+<body>
+<header><div class="inner"><a class="brand" href="../">XORA</a></div></header>
+<main>
+<p class="eyebrow">ELECTRICAL ESTIMATE TOOL</p>
+<h1>電気積算オートシート<br>拾った数量を入れるだけで、内訳書まで自動で出るExcel</h1>
+<p>ケーブルの長さと器具の個数、自社の材料仕入単価を入れると、<strong>材料費・雑材料費・人工・労務費・複合単価・区分別内訳書（諸経費・消費税込み）</strong>が自動で計算されます。歩掛は国土交通省「公共建築工事標準単価積算基準（令和8年改定）」、電工単価は「令和8年3月から適用する公共工事設計労務単価」47都道府県分を収録しています。</p>
+<p class="price">買い切り ¥29,800（税込）</p>
+<p>
+<a class="btn btn-pay" id="buy" href="STRIPE_PAYMENT_LINK_PLACEHOLDER" aria-disabled="true" onclick="if(this.getAttribute('aria-disabled')==='true'){event.preventDefault();alert('決済の受付は準備中です。体験版はいま無料でダウンロードできます。');}">購入する（カード決済）</a>
+<a class="btn btn-free" href="denki_sekisan_autosheet_trial.zip" download>体験版を無料ダウンロード</a>
+</p>
+<p class="note">決済の受付は準備中です（開始後はこのボタンからカード決済でき、決済完了画面にダウンロードURLが表示されます）。体験版は配線10行・器具5行まで、計算は製品版と同じです。</p>
+
+<h2>収録データ</h2>
+<table>
+<tr><th>600Vポリエチレンケーブル（EM-CE）</th><td>2〜325mm²・1C〜4C の52種。電工歩掛・材料割増率（二重天井内等／左記以外）・雑材料率（表E1-1-6）</td></tr>
+<tr><th>配線器具</th><td>タンブラスイッチ25種（表E1-2-1）、コンセント等26種（表E1-2-2）の電工歩掛</td></tr>
+<tr><th>施工の補正</th><td>ケーブルラック1.2倍、二重天井内等0.8倍、PF・CD・波付管内0.9倍、コンクリートサドル止め2.0倍、木造サドル・ステープル止め1.5倍（表E1-1-6 注記）</td></tr>
+<tr><th>電工の労務単価</th><td>47都道府県（令和8年3月適用）。都道府県を選ぶだけで入ります。自社単価で上書きできます</td></tr>
+</table>
+
+<h2>使い方</h2>
+<ol>
+<li>「設定」で件名・都道府県・諸経費率を入れる</li>
+<li>「拾い_配線」「拾い_器具」に拾った数量と材料単価を入れる（品名・場所・施工方法はプルダウン。CSVの貼り付けも可）</li>
+<li>「内訳書」に区分別集計と税込合計が出る。そのまま印刷・PDF化</li>
+</ol>
+
+<h2>入っていないもの</h2>
+<ul>
+<li>材料単価（物価資料の掲載価格は収録していません。自社の仕入値を入れてください）</li>
+<li>電線管など、基準上「市場単価」扱いの工種の歩掛</li>
+<li>図面の自動読み取り（拾いは人が行い、積算以降を自動化する道具です）</li>
+</ul>
+
+<h2>動作環境・ご注意</h2>
+<ul>
+<li>Excel 2016以降（Windows／Mac）・Googleスプレッドシート。マクロ不使用</li>
+<li>計算の道具です。見積金額の決定と確認はご購入者の責任で行ってください</li>
+<li>デジタル商品のため、お客様都合の返品はできません。ファイルの不具合で直せない場合は全額返金します</li>
+<li>ご購入者の事業者内で利用できます。再配布・転売はできません</li>
+</ul>
+
+<h2>出典</h2>
+<ul class="note">
+<li><a href="https://www.mlit.go.jp/gobuild/kijun_touitukijyun_s_hyoujyun_bugakari.htm">国土交通省 公共建築工事標準単価積算基準（令和8年改定）</a></li>
+<li><a href="https://www.mlit.go.jp/report/press/content/001981942.pdf">令和8年3月から適用する公共工事設計労務単価（PDF）</a></li>
+</ul>
+<p class="note"><a href="tokushoho.html">特定商取引法に基づく表記</a> ／ お問い合わせ: hello.xoraworld@gmail.com（件名「積算シート」）</p>
+</main>
+<footer><div class="inner">© XORA</div></footer>
+</body>
+</html>
