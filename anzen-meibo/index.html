@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>作業員名簿・期限管理オートシート — 名簿と期限切れチェックを自動化 — XORA</title>
+<meta name="description" content="作業員を1回登録すると、年齢・経験年数・健診期限・資格期限を自動計算し、作業員名簿をそのまま印刷できるExcel。買い切り¥7,980（税込）。体験版無料。">
+<link rel="canonical" href="https://helloxoraworld-lgtm.github.io/xora-site/anzen-meibo/">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="XORA">
+<meta property="og:title" content="作業員名簿・期限管理オートシート — 名簿と期限切れチェックを自動化 — XORA">
+<meta property="og:url" content="https://helloxoraworld-lgtm.github.io/xora-site/anzen-meibo/">
+<style>
+:root {
+  --xora-human: #D9A441;
+  --xora-white: #F3F0E8;
+  --xora-ai: #21C7C7;
+  --xora-obsidian: #03080F;
+  --xora-text-strong: rgba(243, 240, 232, 0.96);
+  --xora-text-body: rgba(243, 240, 232, 0.78);
+  --xora-text-muted: rgba(243, 240, 232, 0.56);
+  --xora-border: rgba(243, 240, 232, 0.18);
+  --font-sans: -apple-system, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--xora-obsidian);
+  color: var(--xora-text-body);
+  font-family: var(--font-sans);
+  line-height: 1.7;
+  min-height: 100vh;
+}
+a { color: var(--xora-ai); text-decoration: none; }
+a:hover { text-decoration: underline; }
+header {
+  border-bottom: 1px solid rgba(243, 240, 232, 0.08);
+  padding: 20px 24px;
+}
+header .inner, main, footer .inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.brand {
+  color: var(--xora-white);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+.brand:hover { text-decoration: none; color: var(--xora-white); }
+main { padding: 48px 24px 80px; }
+.eyebrow {
+  color: var(--xora-human);
+  letter-spacing: 0.14em;
+  font-size: 12px;
+  margin: 0 0 16px;
+}
+h1 {
+  color: var(--xora-text-strong);
+  font-size: clamp(1.6rem, 4vw, 2.15rem);
+  line-height: 1.35;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+.lead { font-size: 1.05rem; margin: 0 0 28px; }
+.cta {
+  display: inline-block;
+  background: var(--xora-human);
+  color: #160e00;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 2px;
+  text-decoration: none;
+}
+.cta:hover { text-decoration: none; filter: brightness(1.05); }
+.note { color: var(--xora-text-muted); font-size: 0.9rem; margin: 12px 0 0; }
+section { margin-top: 56px; }
+h2 {
+  color: var(--xora-text-strong);
+  font-size: 1.2rem;
+  margin: 0 0 16px;
+  font-weight: 600;
+}
+ul { margin: 0; padding: 0 0 0 1.15em; }
+li { margin: 0 0 8px; }
+.price {
+  border: 1px solid var(--xora-border);
+  padding: 20px 22px;
+  margin: 0 0 16px;
+}
+.price strong {
+  display: block;
+  color: var(--xora-text-strong);
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+.disclaimer {
+  border-top: 1px solid var(--xora-border);
+  margin-top: 64px;
+  padding-top: 24px;
+  color: var(--xora-text-muted);
+  font-size: 0.88rem;
+}
+footer {
+  border-top: 1px solid rgba(243, 240, 232, 0.08);
+  padding: 24px;
+  color: var(--xora-text-muted);
+  font-size: 0.88rem;
+}
+footer a { color: var(--xora-text-body); }
+
+.price{color:var(--xora-white);font-size:1.6rem;font-weight:700}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:700;margin:6px 8px 6px 0}
+.btn-pay{background:var(--xora-human);color:#03080F}
+.btn-pay[aria-disabled=true]{background:#555;color:#ddd;cursor:not-allowed}
+.btn-free{border:1px solid var(--xora-ai);color:var(--xora-ai)}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{border-bottom:1px solid var(--xora-border);padding:.6em .5em;text-align:left;vertical-align:top}
+th{color:var(--xora-text-strong);font-weight:600}
+.note{color:var(--xora-text-muted);font-size:.9rem}
+h2{color:var(--xora-text-strong);font-size:1.2rem;margin-top:2.2em}
+</style>
+</head>
+<body>
+<header><div class="inner"><a class="brand" href="../">XORA</a></div></header>
+<main>
+<p class="eyebrow">SAFETY DOCUMENT TOOL</p>
+<h1>作業員名簿・期限管理オートシート<br>1回入れれば、名簿も期限切れチェックも自動のExcel</h1>
+<p>作業員を1人1行で登録すると、<strong>年齢・経験年数・健康診断の期限・資格の有効期限</strong>を自動計算。期限切れは赤、60日以内は黄色で一覧に出ます。作業員名簿は No. を入れるだけで本人の情報が入り、そのまま印刷・PDFで提出用の下書きになります。車検・自賠責・任意保険の期限も管理できます。</p>
+<p class="price">買い切り ¥7,980（税込）</p>
+<p>
+<a class="btn btn-pay" id="buy" href="STRIPE_PAYMENT_LINK_PLACEHOLDER" aria-disabled="true" onclick="if(this.getAttribute('aria-disabled')==='true'){event.preventDefault();alert('決済の受付は準備中です。体験版はいま無料でダウンロードできます。');}">購入する（カード決済）</a>
+<a class="btn btn-free" href="anzen_meibo_autosheet_trial.zip" download>体験版を無料ダウンロード</a>
+</p>
+<p class="note">決済の受付は準備中です（開始後はこのボタンからカード決済でき、決済完了画面にダウンロードURLが表示されます）。体験版は作業員3人・車両1台まで、計算は製品版と同じです。</p>
+<h2>できること</h2>
+<table>
+<tr><th>作業員マスタ</th><td>氏名・職種・生年月日・雇入日・住所・家族連絡先・血液型・血圧・健康診断・特殊健診・社会保険（健保・年金・雇用）・CCUS技能者ID・雇入時教育・資格3つと有効期限。製品版は200人まで</td></tr>
+<tr><th>自動計算</th><td>年齢・経験年数（基準日で自動更新）、健診期限（受診日から1年）、最短期限、状態（期限切れ／残り◯日／OK）</td></tr>
+<tr><th>作業員名簿</th><td>全建統一様式第5号の記載項目を参考にした独自様式。1枚15人、A3横で印刷。期限切れの人は赤で表示</td></tr>
+<tr><th>車両</th><td>車検・自賠責・任意保険の満了日と警告。製品版は50台まで</td></tr>
+</table>
+<h2>価格の比較（2026年12月1日に各社の公開ページで確認）</h2>
+<table>
+<tr><th>本品（Excel・買い切り）</th><td>¥7,980（税込）</td></tr>
+<tr><th>シンプル安全台帳（買い切りアプリ）</th><td>¥9,800（税込）</td></tr>
+<tr><th>ピーシーエス 作業員名簿（ソフト）</th><td>¥15,000（税抜）＋初期導入費</td></tr>
+<tr><th>SafeDraft（安全書類15種のソフト）</th><td>¥39,800（税抜）</td></tr>
+</table>
+<h2>動作環境・ご注意</h2>
+<ul>
+<li>Excel 2016以降（Windows／Mac）・Googleスプレッドシート。マクロ不使用。データは外部に送信されません</li>
+<li>元請指定の様式がある場合はそちらに従ってください。本品は名簿づくりと期限管理を楽にする道具です</li>
+<li>デジタル商品のため、お客様都合の返品はできません。ファイルの不具合で直せない場合は全額返金します</li>
+<li>ご購入者の事業者内で利用できます。再配布・転売はできません</li>
+</ul>
+<p class="note"><a href="tokushoho.html">特定商取引法に基づく表記</a> ／ お問い合わせ: hello.xoraworld@gmail.com（件名「作業員名簿シート」）</p>
+</main>
+<footer><div class="inner">© XORA</div></footer>
+</body>
+</html>

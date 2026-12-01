@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAE Corporate Tax + VAT Workbook (Excel) — XORA</title>
+<meta name="description" content="Excel workbook: UAE Corporate Tax computation with Small Business Relief, interest cap and loss rules, plus a VAT 201 worksheet and deadline tracker. One-time US$39. Free trial.">
+<link rel="canonical" href="https://helloxoraworld-lgtm.github.io/xora-site/uae-tax/">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="XORA">
+<meta property="og:title" content="UAE Corporate Tax + VAT Workbook (Excel) — XORA">
+<meta property="og:url" content="https://helloxoraworld-lgtm.github.io/xora-site/uae-tax/">
+<style>
+:root {
+  --xora-human: #D9A441;
+  --xora-white: #F3F0E8;
+  --xora-ai: #21C7C7;
+  --xora-obsidian: #03080F;
+  --xora-text-strong: rgba(243, 240, 232, 0.96);
+  --xora-text-body: rgba(243, 240, 232, 0.78);
+  --xora-text-muted: rgba(243, 240, 232, 0.56);
+  --xora-border: rgba(243, 240, 232, 0.18);
+  --font-sans: -apple-system, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--xora-obsidian);
+  color: var(--xora-text-body);
+  font-family: var(--font-sans);
+  line-height: 1.7;
+  min-height: 100vh;
+}
+a { color: var(--xora-ai); text-decoration: none; }
+a:hover { text-decoration: underline; }
+header {
+  border-bottom: 1px solid rgba(243, 240, 232, 0.08);
+  padding: 20px 24px;
+}
+header .inner, main, footer .inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.brand {
+  color: var(--xora-white);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+.brand:hover { text-decoration: none; color: var(--xora-white); }
+main { padding: 48px 24px 80px; }
+.eyebrow {
+  color: var(--xora-human);
+  letter-spacing: 0.14em;
+  font-size: 12px;
+  margin: 0 0 16px;
+}
+h1 {
+  color: var(--xora-text-strong);
+  font-size: clamp(1.6rem, 4vw, 2.15rem);
+  line-height: 1.35;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+.lead { font-size: 1.05rem; margin: 0 0 28px; }
+.cta {
+  display: inline-block;
+  background: var(--xora-human);
+  color: #160e00;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 2px;
+  text-decoration: none;
+}
+.cta:hover { text-decoration: none; filter: brightness(1.05); }
+.note { color: var(--xora-text-muted); font-size: 0.9rem; margin: 12px 0 0; }
+section { margin-top: 56px; }
+h2 {
+  color: var(--xora-text-strong);
+  font-size: 1.2rem;
+  margin: 0 0 16px;
+  font-weight: 600;
+}
+ul { margin: 0; padding: 0 0 0 1.15em; }
+li { margin: 0 0 8px; }
+.price {
+  border: 1px solid var(--xora-border);
+  padding: 20px 22px;
+  margin: 0 0 16px;
+}
+.price strong {
+  display: block;
+  color: var(--xora-text-strong);
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+.disclaimer {
+  border-top: 1px solid var(--xora-border);
+  margin-top: 64px;
+  padding-top: 24px;
+  color: var(--xora-text-muted);
+  font-size: 0.88rem;
+}
+footer {
+  border-top: 1px solid rgba(243, 240, 232, 0.08);
+  padding: 24px;
+  color: var(--xora-text-muted);
+  font-size: 0.88rem;
+}
+footer a { color: var(--xora-text-body); }
+
+.price{color:var(--xora-white);font-size:1.6rem;font-weight:700}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:700;margin:6px 8px 6px 0}
+.btn-pay{background:var(--xora-human);color:#03080F}
+.btn-pay[aria-disabled=true]{background:#555;color:#ddd;cursor:not-allowed}
+.btn-free{border:1px solid var(--xora-ai);color:var(--xora-ai)}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{border-bottom:1px solid var(--xora-border);padding:.6em .5em;text-align:left;vertical-align:top}
+th{color:var(--xora-text-strong);font-weight:600}
+.note{color:var(--xora-text-muted);font-size:.9rem}
+h2{color:var(--xora-text-strong);font-size:1.2rem;margin-top:2.2em}
+</style>
+</head>
+<body>
+<header><div class="inner"><a class="brand" href="../">XORA</a></div></header>
+<main>
+<p class="eyebrow">UAE TAX WORKBOOK</p>
+<h1>UAE Corporate Tax + VAT Workbook<br>From accounting profit to tax payable, in the statutory order</h1>
+<p>Enter your revenue, accounting profit and a few adjustments in AED. The workbook checks <strong>Small Business Relief</strong>, applies the <strong>50% entertainment add-back</strong>, fines and non-deductibles, the <strong>interest cap</strong> (higher of 30% of tax-EBITDA or AED 12m), the <strong>75% loss cap</strong> and the <strong>0% / 9%</strong> bands, then shows your return and payment due date. A VAT 201 worksheet and a deadline tracker are included.</p>
+<p class="price">One-time US$39</p>
+<p>
+<a class="btn btn-pay" id="buy" href="STRIPE_PAYMENT_LINK_PLACEHOLDER" aria-disabled="true" onclick="if(this.getAttribute('aria-disabled')==='true'){event.preventDefault();alert('Checkout opens soon. The free trial is available now.');}">Buy now (card)</a>
+<a class="btn btn-free" href="uae_ct_vat_workbook_trial.zip" download>Download the free trial</a>
+</p>
+<p class="note">Checkout opens soon; after payment the download link appears on the confirmation page. The trial includes the full Corporate Tax computation; the VAT 201 worksheet and deadline tracker are in the paid version.</p>
+<h2>Why now</h2>
+<p>For a tax period ending 31 March 2026, the Corporate Tax return and payment are due by 31 December 2026 (nine months after period end).</p>
+<h2>What's inside</h2>
+<table>
+<tr><th>CT Inputs / Computation</th><td>Small Business Relief test (revenue up to AED 3m, periods ending by 31 Dec 2029), add-backs, exempt income, interest limitation, losses, foreign tax credit, effective rate, due date. The article reference is printed next to every line</td></tr>
+<tr><th>VAT 201 Worksheet</th><td>Boxes 1a-1g by emirate, 2-7, totals, input VAT 9-11, payable or refundable (12-14), due date 28 days after period end</td></tr>
+<tr><th>Deadlines</th><td>Corporate Tax and four quarterly VAT due dates with days-left warnings</td></tr>
+</table>
+<h2>Price comparison (public pages checked 1 Dec 2026)</h2>
+<table>
+<tr><th>This workbook (CT + VAT)</th><td>US$39</td></tr>
+<tr><th>Bindler UAE CT computation (CT only)</th><td>US$29</td></tr>
+<tr><th>Hoda Finance VAT201 tracker (VAT only)</th><td>US$49</td></tr>
+<tr><th>Hayatiq CT + QFZP workbook (Jan 2027)</th><td>US$59 single / US$149 firm</td></tr>
+</table>
+<h2>Notes</h2>
+<ul>
+<li>A calculator, not tax advice and not the return. Transfer pricing, Tax Groups, QFZP de minimis and Top-up Tax are not modelled</li>
+<li>Excel 2016+ (Windows/Mac) and Google Sheets. No macros</li>
+<li>Digital product: no change-of-mind refunds. If a file defect cannot be fixed, we refund in full</li>
+</ul>
+<p class="note"><a href="tokushoho.html">Commercial disclosure (特定商取引法に基づく表記)</a> / Contact: hello.xoraworld@gmail.com (subject: UAE Tax Workbook)</p>
+</main>
+<footer><div class="inner">© XORA</div></footer>
+</body>
+</html>
