@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>経審P点 試算シート — XORA</title>
+<meta name="description" content="決算の数字を入れると、経営事項審査の総合評定値P点を試算するExcel（X1・X2・Y・Z・W）。改善後との差も比べられます。試算用で、正式な結果は審査で通知されるものです。買い切り¥3,980（税込）。">
+<link rel="canonical" href="https://helloxoraworld-lgtm.github.io/xora-site/keishin-shisan/">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="XORA">
+<meta property="og:title" content="経審P点 試算シート（試算用。正式な結果ではありません）">
+<meta property="og:url" content="https://helloxoraworld-lgtm.github.io/xora-site/keishin-shisan/">
+<meta property="og:locale" content="ja_JP">
+<style>
+:root {
+  --xora-human: #D9A441;
+  --xora-white: #F3F0E8;
+  --xora-ai: #21C7C7;
+  --xora-obsidian: #03080F;
+  --xora-text-strong: rgba(243, 240, 232, 0.96);
+  --xora-text-body: rgba(243, 240, 232, 0.78);
+  --xora-text-muted: rgba(243, 240, 232, 0.56);
+  --xora-border: rgba(243, 240, 232, 0.18);
+  --font-sans: -apple-system, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--xora-obsidian);
+  color: var(--xora-text-body);
+  font-family: var(--font-sans);
+  line-height: 1.7;
+  min-height: 100vh;
+}
+a { color: var(--xora-ai); text-decoration: none; }
+a:hover { text-decoration: underline; }
+header {
+  border-bottom: 1px solid rgba(243, 240, 232, 0.08);
+  padding: 20px 24px;
+}
+header .inner, main, footer .inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.brand {
+  color: var(--xora-white);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+.brand:hover { text-decoration: none; color: var(--xora-white); }
+main { padding: 48px 24px 80px; }
+.eyebrow {
+  color: var(--xora-human);
+  letter-spacing: 0.14em;
+  font-size: 12px;
+  margin: 0 0 16px;
+}
+h1 {
+  color: var(--xora-text-strong);
+  font-size: clamp(1.6rem, 4vw, 2.15rem);
+  line-height: 1.35;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+.lead { font-size: 1.05rem; margin: 0 0 28px; }
+.cta {
+  display: inline-block;
+  background: var(--xora-human);
+  color: #160e00;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 2px;
+  text-decoration: none;
+}
+.cta:hover { text-decoration: none; filter: brightness(1.05); }
+.note { color: var(--xora-text-muted); font-size: 0.9rem; margin: 12px 0 0; }
+section { margin-top: 56px; }
+h2 {
+  color: var(--xora-text-strong);
+  font-size: 1.2rem;
+  margin: 0 0 16px;
+  font-weight: 600;
+}
+ul { margin: 0; padding: 0 0 0 1.15em; }
+li { margin: 0 0 8px; }
+.price {
+  border: 1px solid var(--xora-border);
+  padding: 20px 22px;
+  margin: 0 0 16px;
+}
+.price strong {
+  display: block;
+  color: var(--xora-text-strong);
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+.disclaimer {
+  border-top: 1px solid var(--xora-border);
+  margin-top: 64px;
+  padding-top: 24px;
+  color: var(--xora-text-muted);
+  font-size: 0.88rem;
+}
+footer {
+  border-top: 1px solid rgba(243, 240, 232, 0.08);
+  padding: 24px;
+  color: var(--xora-text-muted);
+  font-size: 0.88rem;
+}
+footer a { color: var(--xora-text-body); }
+
+.price{color:var(--xora-white);font-size:1.6rem;font-weight:700}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:700;margin:6px 8px 6px 0}
+.btn-pay{background:var(--xora-human);color:#03080F}
+.btn-pay[aria-disabled=true]{background:#555;color:#ddd;cursor:not-allowed}
+.btn-free{border:1px solid var(--xora-ai);color:var(--xora-ai)}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{border-bottom:1px solid var(--xora-border);padding:.6em .5em;text-align:left;vertical-align:top}
+th{color:var(--xora-text-strong);font-weight:600}
+.note{color:var(--xora-text-muted);font-size:.9rem}
+h2{color:var(--xora-text-strong);font-size:1.2rem;margin-top:2.2em}
+</style>
+</head>
+<body>
+<header><div class="inner"><a class="brand" href="../">XORA</a></div></header>
+<main>
+<p class="eyebrow">KEISHIN SCORE ESTIMATE</p>
+<h1>経審P点 試算シート<br>決算の数字から総合評定値Pを試算</h1>
+<p style="border:1px solid var(--xora-human);padding:10px 14px;border-radius:6px;color:var(--xora-white)"><strong>これは試算です。</strong>正式な点数は、経営事項審査の結果通知書（または登録経営状況分析機関の分析結果）の数値です。本品の数値を申請・入札・契約の判断にそのまま使わないでください。</p>
+<p>完成工事高・自己資本額・利払前税引前償却前利益・経営状況分析の8指標・技術職員数などを入れると、公開されている評点算出テーブルに沿って<strong>X1・X2・Y・Z・P</strong>を試算します。W（社会性等）は審査の結果や自社の計算の値を入力します。<strong>現状と改善後を並べて、何点動くか</strong>を比べられます。</p>
+<p class="price">買い切り ¥3,980（税込）</p>
+<p>
+<a class="btn btn-pay" id="buy" href="STRIPE_PAYMENT_LINK_PLACEHOLDER" aria-disabled="true" onclick="if(this.getAttribute('aria-disabled')==='true'){event.preventDefault();alert('決済の受付は準備中です。体験版はいま無料でダウンロードできます。');}">購入する（カード決済）</a>
+<a class="btn btn-free" href="keishin_p_shisan_trial.zip" download>体験版を無料ダウンロード</a>
+</p>
+<p class="note">決済の受付は準備中です（開始後はこのボタンからカード決済でき、決済完了画面にダウンロードURLが表示されます）。体験版は1業種のみ・改善後の比較なし、計算は製品版と同じです。</p>
+<h2>できること</h2>
+<table>
+<tr><th>業種別</th><td>最大5業種。業種ごとに完成工事高・元請完成工事高・技術職員数値から X1・Z1・Z2・Z・P を試算。現状／改善後／差</td></tr>
+<tr><th>Y（経営状況）</th><td>8指標を入力し、上限・下限で丸めて経営状況点数A→Yを計算（分析機関の値をそのまま入れる使い方も可）</td></tr>
+<tr><th>X2</th><td>自己資本額点数・利払前税引前償却前利益点数から計算</td></tr>
+<tr><th>テーブル</th><td>評点算出テーブルを収録。出典を明記</td></tr>
+</table>
+<h2>動作環境・ご注意</h2>
+<ul>
+<li>Excel 2016以降（Windows／Mac）・Googleスプレッドシート。マクロ不使用。データは外部に送信されません</li>
+<li><strong>試算用です。</strong>算式・テーブルは公開資料（令和5年1月施行の評点テーブル）にもとづきます。改正があった場合は最新の告示・審査行政庁の資料を優先してください。W（社会性等）は改正（令和8年7月）の影響を受けるため直接入力です</li>
+<li>審査の結果を保証するものではありません。経審の申請代理・書類作成のご相談には応じていません</li>
+<li>デジタル商品のため、お客様都合の返品はできません。ファイルの不具合で直せない場合は全額返金します</li>
+<li>ご購入者の事業者内で利用できます。再配布・転売はできません</li>
+</ul>
+<p class="note"><a href="tokushoho.html">特定商取引法に基づく表記</a> ／ お問い合わせ: hello.xoraworld@gmail.com（件名「経審試算シート」）</p>
+</main>
+<footer><div class="inner">© XORA</div></footer>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>飲食店 原価・値上げ判断シート — XORA</title>
+<meta name="description" content="食材の仕入価格とレシピを入れると、メニューごとの原価・原価率・粗利、目標原価率から逆算した売価の目安と値上げ幅、店全体の理論原価率が出るExcel。税込10%・8%対応。買い切り¥3,980（税込）。">
+<link rel="canonical" href="https://helloxoraworld-lgtm.github.io/xora-site/genka/">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="XORA">
+<meta property="og:title" content="飲食店 原価・値上げ判断シート（レシピ原価と目標売価を自動計算）">
+<meta property="og:url" content="https://helloxoraworld-lgtm.github.io/xora-site/genka/">
+<meta property="og:locale" content="ja_JP">
+<style>
+:root {
+  --xora-human: #D9A441;
+  --xora-white: #F3F0E8;
+  --xora-ai: #21C7C7;
+  --xora-obsidian: #03080F;
+  --xora-text-strong: rgba(243, 240, 232, 0.96);
+  --xora-text-body: rgba(243, 240, 232, 0.78);
+  --xora-text-muted: rgba(243, 240, 232, 0.56);
+  --xora-border: rgba(243, 240, 232, 0.18);
+  --font-sans: -apple-system, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--xora-obsidian);
+  color: var(--xora-text-body);
+  font-family: var(--font-sans);
+  line-height: 1.7;
+  min-height: 100vh;
+}
+a { color: var(--xora-ai); text-decoration: none; }
+a:hover { text-decoration: underline; }
+header {
+  border-bottom: 1px solid rgba(243, 240, 232, 0.08);
+  padding: 20px 24px;
+}
+header .inner, main, footer .inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.brand {
+  color: var(--xora-white);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+.brand:hover { text-decoration: none; color: var(--xora-white); }
+main { padding: 48px 24px 80px; }
+.eyebrow {
+  color: var(--xora-human);
+  letter-spacing: 0.14em;
+  font-size: 12px;
+  margin: 0 0 16px;
+}
+h1 {
+  color: var(--xora-text-strong);
+  font-size: clamp(1.6rem, 4vw, 2.15rem);
+  line-height: 1.35;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+.lead { font-size: 1.05rem; margin: 0 0 28px; }
+.cta {
+  display: inline-block;
+  background: var(--xora-human);
+  color: #160e00;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 2px;
+  text-decoration: none;
+}
+.cta:hover { text-decoration: none; filter: brightness(1.05); }
+.note { color: var(--xora-text-muted); font-size: 0.9rem; margin: 12px 0 0; }
+section { margin-top: 56px; }
+h2 {
+  color: var(--xora-text-strong);
+  font-size: 1.2rem;
+  margin: 0 0 16px;
+  font-weight: 600;
+}
+ul { margin: 0; padding: 0 0 0 1.15em; }
+li { margin: 0 0 8px; }
+.price {
+  border: 1px solid var(--xora-border);
+  padding: 20px 22px;
+  margin: 0 0 16px;
+}
+.price strong {
+  display: block;
+  color: var(--xora-text-strong);
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+.disclaimer {
+  border-top: 1px solid var(--xora-border);
+  margin-top: 64px;
+  padding-top: 24px;
+  color: var(--xora-text-muted);
+  font-size: 0.88rem;
+}
+footer {
+  border-top: 1px solid rgba(243, 240, 232, 0.08);
+  padding: 24px;
+  color: var(--xora-text-muted);
+  font-size: 0.88rem;
+}
+footer a { color: var(--xora-text-body); }
+
+.price{color:var(--xora-white);font-size:1.6rem;font-weight:700}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:700;margin:6px 8px 6px 0}
+.btn-pay{background:var(--xora-human);color:#03080F}
+.btn-pay[aria-disabled=true]{background:#555;color:#ddd;cursor:not-allowed}
+.btn-free{border:1px solid var(--xora-ai);color:var(--xora-ai)}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{border-bottom:1px solid var(--xora-border);padding:.6em .5em;text-align:left;vertical-align:top}
+th{color:var(--xora-text-strong);font-weight:600}
+.note{color:var(--xora-text-muted);font-size:.9rem}
+h2{color:var(--xora-text-strong);font-size:1.2rem;margin-top:2.2em}
+</style>
+</head>
+<body>
+<header><div class="inner"><a class="brand" href="../">XORA</a></div></header>
+<main>
+<p class="eyebrow">RESTAURANT FOOD COST</p>
+<h1>飲食店 原価・値上げ判断シート<br>仕入値が上がったら、どのメニューをいくら上げるかがすぐ分かる</h1>
+<p>食材ごとに仕入価格・内容量・歩留まりを入れ、メニューごとの使用量を入れると、<strong>1人前の原価・原価率・粗利</strong>が自動で出ます。目標原価率を超えたメニューは赤になり、<strong>目標原価率に戻すための売価の目安（税込・10円単位）と値上げ幅</strong>も出ます。仕入値を1か所直せば全メニューに反映されます。</p>
+<p class="price">買い切り ¥3,980（税込）</p>
+<p>
+<a class="btn btn-pay" id="buy" href="STRIPE_PAYMENT_LINK_PLACEHOLDER" aria-disabled="true" onclick="if(this.getAttribute('aria-disabled')==='true'){event.preventDefault();alert('決済の受付は準備中です。体験版はいま無料でダウンロードできます。');}">購入する（カード決済）</a>
+<a class="btn btn-free" href="genka_sheet_trial.zip" download>体験版を無料ダウンロード</a>
+</p>
+<p class="note">決済の受付は準備中です（開始後はこのボタンからカード決済でき、決済完了画面にダウンロードURLが表示されます）。体験版は食材30品・レシピ60行・メニュー5品まで、計算は製品版と同じです。</p>
+<h2>できること</h2>
+<table>
+<tr><th>食材</th><td>仕入価格（税抜）・内容量・単位・歩留まりから、実際に使える分の単価を計算。製品版は300品まで</td></tr>
+<tr><th>レシピ</th><td>メニューと食材をプルダウンで選び、使用量を入れるだけ。製品版は2,000行まで</td></tr>
+<tr><th>メニュー</th><td>売価（税込）・税区分（店内10%／持ち帰り8%）から税抜売価・原価率・粗利・月の粗利、目標売価の目安と値上げ幅。製品版は200品まで</td></tr>
+<tr><th>集計</th><td>店全体の月の売上・理論原価・理論原価率・粗利、目標超えのメニュー数</td></tr>
+</table>
+<h2>動作環境・ご注意</h2>
+<ul>
+<li>Excel 2016以降（Windows／Mac）・Googleスプレッドシート。マクロ不使用。データは外部に送信されません</li>
+<li>理論原価はレシピ通りに作った場合の原価です。ロス・まかない・廃棄は含みません</li>
+<li>デジタル商品のため、お客様都合の返品はできません。ファイルの不具合で直せない場合は全額返金します</li>
+<li>ご購入者の事業者内で利用できます。再配布・転売はできません</li>
+</ul>
+<p class="note"><a href="tokushoho.html">特定商取引法に基づく表記</a> ／ お問い合わせ: hello.xoraworld@gmail.com（件名「原価シート」）</p>
+</main>
+<footer><div class="inner">© XORA</div></footer>
+</body>
+</html>
