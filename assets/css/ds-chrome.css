@@ -1,0 +1,54 @@
+/* ds-chrome.css — 独自デザインのページ（restore/）に、共通のヘッダー・フッター・色だけを載せる */
+:root{
+  --c-navy:#0B1424; --c-navy-2:#121E33; --c-ink:#1A2233; --c-body:#3D4759; --c-muted:#5F6B7E;
+  --c-line:#E3E7EE; --c-bg:#FFFFFF; --c-soft:#F5F7FA; --c-soft-2:#EEF6F6;
+  --c-primary:#0B7C85; --c-primary-d:#075F66; --c-gold:#D9A441; --c-gold-d:#8A5F10; --c-cyan:#21C7C7;
+  --c-on-dark:#F3F0E8; --c-on-dark-2:rgba(243,240,232,.78);
+  --font:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+  --fs-xs:.8125rem; --fs-sm:.9375rem; --fs-md:1rem; --fs-lg:1.125rem;
+  --fs-h3:clamp(1.0625rem,1rem + .4vw,1.25rem); --fs-h2:clamp(1.5rem,1.2rem + 1.4vw,2.125rem); --fs-h1:clamp(1.875rem,1.3rem + 2.8vw,3.25rem);
+  --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:32px; --sp-7:48px; --sp-8:72px; --sp-9:104px;
+  --r-sm:8px; --r-md:14px; --r-lg:22px; --r-pill:999px;
+  --shadow-1:0 1px 2px rgba(11,20,36,.06),0 4px 14px rgba(11,20,36,.06);
+  --shadow-2:0 2px 6px rgba(11,20,36,.08),0 18px 40px rgba(11,20,36,.10);
+  --w:1120px;
+}
+/* header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(11,20,36,.96);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid rgba(243,240,232,.08)}
+.hdr__in{display:flex;align-items:center;gap:var(--sp-5);height:64px}
+.hdr__logo img{width:117px;height:28px}
+.hdr__nav{display:flex;gap:var(--sp-5);margin-left:auto;list-style:none;padding:0;margin-top:0;margin-bottom:0}
+.hdr__nav a{color:var(--c-on-dark-2);text-decoration:none;font-size:var(--fs-sm);font-weight:500}
+.hdr__nav a:hover,.hdr__nav a[aria-current]{color:#fff}
+.hdr__cta{margin-left:var(--sp-2)}
+.hdr__menu{display:none;margin-left:auto}
+.hdr__menu summary{white-space:nowrap;list-style:none;cursor:pointer;color:var(--c-on-dark);font-size:var(--fs-sm);font-weight:700;padding:8px 14px;border:1px solid rgba(243,240,232,.3);border-radius:var(--r-pill)}
+.hdr__menu summary::-webkit-details-marker{display:none}
+.hdr__menu ul{position:absolute;right:16px;top:60px;background:var(--c-navy-2);border-radius:var(--r-md);padding:var(--sp-3) 0;margin:0;list-style:none;min-width:220px;box-shadow:var(--shadow-2)}
+.hdr__menu li a{display:block;padding:12px 20px;color:var(--c-on-dark);text-decoration:none}
+@media (max-width:860px){.hdr .hdr__nav,.hdr .hdr__cta{display:none}.hdr__menu{display:block}}
+
+
+.hdr .btn,.ftr .btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 18px;border-radius:var(--r-pill);font-weight:700;font-size:var(--fs-sm);text-decoration:none;white-space:nowrap}
+.hdr .btn--pay{background:var(--c-gold);color:#1B1203}
+.hdr .wrap,.ftr .wrap{max-width:var(--w);width:auto;margin:0 auto;padding:0 var(--sp-5)}
+.hdr__logo img{display:block}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
+/* footer */
+.ftr{background:var(--c-navy);color:var(--c-on-dark-2);padding:var(--sp-7) 0 var(--sp-6);font-size:var(--fs-sm)}
+.ftr a{color:var(--c-on-dark)}
+.ftr__grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:var(--sp-6)}
+.ftr ul{list-style:none;padding:0;margin:0}.ftr li{margin:0 0 var(--sp-2)}
+.ftr h3{font-size:var(--fs-sm);color:#fff;margin-bottom:var(--sp-3);letter-spacing:.1em}
+.ftr__copy{border-top:1px solid rgba(243,240,232,.12);margin-top:var(--sp-6);padding-top:var(--sp-4);font-size:var(--fs-xs)}
+@media (max-width:760px){.ftr__grid{grid-template-columns:1fr}}
+
+
+.ftr h3{line-height:1.4;letter-spacing:.1em}
+.ftr p{margin:0 0 12px}
+/* restore の配色を共通パレットに寄せる */
+:root{--bg:#0B1424;--panel:#121E33;--panel-alt:#16263F;--line:#2A3B55;--cyan:#21C7C7;--cyan-ink:#062022;--amber:#D9A441}
+body{font-family:var(--font)!important}
+.site-header{min-height:64px!important;border-bottom:1px solid var(--line)}.site-header .brand{font-size:18px}
+@media (max-width:860px){.hdr .hdr__cta{display:none!important}}
+.ftr h2{font-size:var(--fs-sm);color:#fff;margin:0 0 var(--sp-3);letter-spacing:.1em;line-height:1.4}

@@ -199,3 +199,11 @@ p{margin:0 0 var(--sp-4)}
 br.sp{display:none}
 @media (max-width:900px){.mock__cap{position:static;display:block;margin-top:14px}.mock__sp{bottom:28px}}
 @media (max-width:560px){.mock__sp{display:none}.btn{white-space:normal;text-align:center}.card{padding:22px 20px}.section{padding:56px 0}.sec-head{margin-bottom:32px}br.sp{display:inline}br.pc{display:none}}
+
+/* photo figure (CC0 images, see credits.html) */
+.lg-fig{margin:0}
+.lg-fig img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-lg);box-shadow:0 24px 50px rgba(0,0,0,.45)}
+.lg-fig figcaption{font-size:11px;color:rgba(243,240,232,.65);margin-top:8px}
+.lg-fig figcaption a{color:rgba(243,240,232,.85)}
+@media (max-width:900px){.lg-fig img{aspect-ratio:16/9}.hero__grid{grid-template-columns:1fr!important}}
+.ftr h2{font-size:var(--fs-sm);color:#fff;margin:0 0 var(--sp-3);letter-spacing:.1em;line-height:1.4}

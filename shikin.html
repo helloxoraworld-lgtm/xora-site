@@ -23,7 +23,12 @@
 <meta name="twitter:image" content="https://helloxoraworld-lgtm.github.io/xora-site/assets/og-image.png">
 
 <link rel="icon" href="assets/images/xora-symbol.svg?v=10" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/common.css?v=10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="./assets/css/ds.css?v=2">
+<link rel="stylesheet" href="./assets/css/legacy.css?v=1">
 <style>
 .numtable{width:100%;border-collapse:collapse;margin:0 0 22px;font-size:.95rem}
 .numtable th,.numtable td{border:1px solid rgba(128,140,155,.3);padding:8px 10px;text-align:left;vertical-align:top}
@@ -49,9 +54,15 @@
 </style>
 <script async src="https://umami-ten-kohl.vercel.app/script.js" data-website-id="87b22aeb-593b-47a9-9dd3-aabd0ae0591d"></script>
 </head>
-<body>
+<body class="lc">
 
-<header id="site-header" data-base="./" data-active=""></header>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="hdr"><div class="wrap hdr__in">
+<a class="hdr__logo" href="./" aria-label="XORA トップへ"><img src="./assets/images/xora-logo.svg?v=9" alt="XORA" width="117" height="28"></a>
+<ul class="hdr__nav"><li><a href="./lp-seisaku/">LP制作</a></li><li><a href="./jidoka/">業務の自動化</a></li><li><a href="./works/">制作例</a></li><li><a href="./shop/">テンプレート</a></li><li><a href="./contact.html">お問い合わせ</a></li></ul>
+<a class="btn btn--pay btn--sm hdr__cta" href="./contact.html">メールで相談する</a>
+<details class="hdr__menu"><summary>メニュー</summary><ul><li><a href="./lp-seisaku/">LP制作</a></li><li><a href="./jidoka/">業務の自動化</a></li><li><a href="./works/">制作例</a></li><li><a href="./shop/">テンプレート</a></li><li><a href="./contact.html">お問い合わせ</a></li><li><a href="./contact.html">メールで相談する</a></li></ul></details>
+</div></header>
 
 <main id="main">
 
@@ -200,8 +211,6 @@
   </section>
 
 </main>
-
-<script src="assets/js/header.js?v=10"></script>
 <script>
 if (location.hostname.indexOf("github.io") !== -1) {
   var gc = document.createElement("script");
@@ -211,5 +220,26 @@ if (location.hostname.indexOf("github.io") !== -1) {
   document.body.appendChild(gc);
 }
 </script>
+<footer class="ftr"><div class="wrap">
+<div class="ftr__grid">
+<div><img src="./assets/images/xora-logo.svg?v=9" alt="XORA" width="117" height="28" loading="lazy">
+<p style="margin-top:16px">小さな会社のWebと手作業を、定額で。<br>やり取りはメールだけです（通話・ビデオ会議・訪問はしません）。</p>
+<p class="xs">運営: XORA（神﨑隆聖）</p></div>
+<div><h2>サービス</h2><ul>
+<li><a href="./lp-seisaku/">1ページのLP制作</a></li>
+<li><a href="./jidoka/">小さな業務の自動化</a></li>
+<li><a href="./shop/">業務テンプレート（Excel・Word）</a></li>
+<li><a href="./restore/">既存サイトの不具合修理</a></li>
+<li><a href="./works/">サンプル制作例</a></li>
+</ul></div>
+<div><h2>ご案内</h2><ul>
+
+<li><a href="./contact.html">お問い合わせ（メール）</a></li>
+<li><a href="./shop/en/">Products in English</a></li>
+<li><a href="./credits.html">画像の出典</a></li>
+</ul></div>
+</div>
+<p class="ftr__copy">© XORA</p>
+</div></footer>
 </body>
 </html>
