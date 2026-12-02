@@ -8,154 +8,145 @@
 <link rel="canonical" href="https://helloxoraworld-lgtm.github.io/xora-site/jidoka/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="XORA">
-<meta property="og:title" content="小さな業務の自動化（GAS・Excel）">
+<meta property="og:title" content="小さな業務の自動化（GAS・Excel）定額¥10,000〜｜メールだけで完結 — XORA">
+<meta property="og:description" content="Googleスプレッドシート（GAS）・Excelの転記・集計・帳票・通知を自動化。ベーシック¥10,000／スタンダード¥25,000／プレミアム¥50,000（税込）。相談から納品までメールだけ、通話なし。">
 <meta property="og:url" content="https://helloxoraworld-lgtm.github.io/xora-site/jidoka/">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:description" content="Googleスプレッドシート（GAS）・Excelの転記・集計・帳票・通知を自動化。ベーシック¥10,000／スタンダード¥25,000／プレミアム¥50,000（税込）。相談から納品までメールだけ、通話なし。">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://helloxoraworld-lgtm.github.io/xora-site/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1424">
+<link rel="icon" href="../assets/images/xora-symbol.svg?v=10" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="../assets/css/ds.css?v=1">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "小さな業務の自動化（GAS・Excel）", "provider": {"@type": "Organization", "name": "XORA"}, "offers": [{"@type": "Offer", "name": "ベーシック", "price": "10000", "priceCurrency": "JPY", "url": "https://helloxoraworld-lgtm.github.io/xora-site/jidoka/", "seller": {"@type": "Organization", "name": "XORA"}}, {"@type": "Offer", "name": "スタンダード", "price": "25000", "priceCurrency": "JPY", "url": "https://helloxoraworld-lgtm.github.io/xora-site/jidoka/", "seller": {"@type": "Organization", "name": "XORA"}}, {"@type": "Offer", "name": "プレミアム", "price": "50000", "priceCurrency": "JPY", "url": "https://helloxoraworld-lgtm.github.io/xora-site/jidoka/", "seller": {"@type": "Organization", "name": "XORA"}}]}</script>
-<style>
-:root {
-  --xora-human: #D9A441;
-  --xora-white: #F3F0E8;
-  --xora-ai: #21C7C7;
-  --xora-obsidian: #03080F;
-  --xora-text-strong: rgba(243, 240, 232, 0.96);
-  --xora-text-body: rgba(243, 240, 232, 0.78);
-  --xora-text-muted: rgba(243, 240, 232, 0.56);
-  --xora-border: rgba(243, 240, 232, 0.18);
-  --font-sans: -apple-system, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
-}
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body {
-  margin: 0;
-  background: var(--xora-obsidian);
-  color: var(--xora-text-body);
-  font-family: var(--font-sans);
-  line-height: 1.7;
-  min-height: 100vh;
-}
-a { color: var(--xora-ai); text-decoration: none; }
-a:hover { text-decoration: underline; }
-header {
-  border-bottom: 1px solid rgba(243, 240, 232, 0.08);
-  padding: 20px 24px;
-}
-header .inner, main, footer .inner {
-  max-width: 760px;
-  margin: 0 auto;
-}
-.brand {
-  color: var(--xora-white);
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-decoration: none;
-}
-.brand:hover { text-decoration: none; color: var(--xora-white); }
-main { padding: 48px 24px 80px; }
-.eyebrow {
-  color: var(--xora-human);
-  letter-spacing: 0.14em;
-  font-size: 12px;
-  margin: 0 0 16px;
-}
-h1 {
-  color: var(--xora-text-strong);
-  font-size: clamp(1.6rem, 4vw, 2.15rem);
-  line-height: 1.35;
-  font-weight: 600;
-  margin: 0 0 16px;
-}
-.lead { font-size: 1.05rem; margin: 0 0 28px; }
-.cta {
-  display: inline-block;
-  background: var(--xora-human);
-  color: #160e00;
-  font-weight: 700;
-  padding: 12px 20px;
-  border-radius: 2px;
-  text-decoration: none;
-}
-.cta:hover { text-decoration: none; filter: brightness(1.05); }
-.note { color: var(--xora-text-muted); font-size: 0.9rem; margin: 12px 0 0; }
-section { margin-top: 56px; }
-h2 {
-  color: var(--xora-text-strong);
-  font-size: 1.2rem;
-  margin: 0 0 16px;
-  font-weight: 600;
-}
-ul { margin: 0; padding: 0 0 0 1.15em; }
-li { margin: 0 0 8px; }
-.price {
-  border: 1px solid var(--xora-border);
-  padding: 20px 22px;
-  margin: 0 0 16px;
-}
-.price strong {
-  display: block;
-  color: var(--xora-text-strong);
-  font-size: 1.25rem;
-  margin-bottom: 8px;
-}
-.disclaimer {
-  border-top: 1px solid var(--xora-border);
-  margin-top: 64px;
-  padding-top: 24px;
-  color: var(--xora-text-muted);
-  font-size: 0.88rem;
-}
-footer {
-  border-top: 1px solid rgba(243, 240, 232, 0.08);
-  padding: 24px;
-  color: var(--xora-text-muted);
-  font-size: 0.88rem;
-}
-footer a { color: var(--xora-text-body); }
-
-.price{color:var(--xora-white);font-size:1.6rem;font-weight:700}
-.btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:700;margin:6px 8px 6px 0}
-.btn-pay{background:var(--xora-human);color:#03080F}
-.btn-pay[aria-disabled=true]{background:#555;color:#ddd;cursor:not-allowed}
-.btn-free{border:1px solid var(--xora-ai);color:var(--xora-ai)}
-table{width:100%;border-collapse:collapse;margin:12px 0}
-th,td{border-bottom:1px solid var(--xora-border);padding:.6em .5em;text-align:left;vertical-align:top}
-th{color:var(--xora-text-strong);font-weight:600}
-.note{color:var(--xora-text-muted);font-size:.9rem}
-h2{color:var(--xora-text-strong);font-size:1.2rem;margin-top:2.2em}
-</style>
 </head>
-<body>
-<header><div class="inner"><a class="brand" href="../">XORA</a></div></header>
-<main>
-<p class="eyebrow">SMALL AUTOMATION</p>
-<h1>小さな業務の自動化（Googleスプレッドシート・GAS・Excel）<br>定額3メニュー・やり取りはメールだけ</h1>
-<p>毎日・毎月の「転記」「集計」「帳票づくり」「通知」を、Googleスプレッドシート（Google Apps Script）かExcelで自動にして、動く状態でお渡しします。相談・要件の確認・納品まで、<strong>すべてメールで行います（通話・ビデオ会議はしません）</strong>。</p>
-<h2>料金（税込・定額）</h2>
-<table>
-<tr><th>ベーシック ¥10,000</th><td>作業1つの自動化（例：フォームの回答を1つの表にまとめる、CSVを決まった形に整える、毎朝の定型メールの下書きを作る）。納品の目安 5営業日</td><td><a class="btn btn-pay" href="https://buy.stripe.com/4gMbJ29E92g9glzbWA1Nu0p" aria-disabled="false">ベーシックを申し込む</a></td></tr>
-<tr><th>スタンダード ¥25,000</th><td>作業3つまで（例：フォーム→集計→通知、取引先ごとの請求書PDFの一括作成）。手順書つき。納品の目安 7営業日</td><td><a class="btn btn-pay" href="https://buy.stripe.com/dRm4gA2bH3kdd9n7Gk1Nu0q" aria-disabled="false">スタンダードを申し込む</a></td></tr>
-<tr><th>プレミアム ¥50,000</th><td>外部サービスとの連携を含む自動化（例：Gmail・Googleカレンダー・Slack・LINE公式アカウント等への通知、毎日の自動実行）。手順書つき。納品の目安 10営業日</td><td><a class="btn btn-pay" href="https://buy.stripe.com/eVq00k6rX081fhv4u81Nu0r" aria-disabled="false">プレミアムを申し込む</a></td></tr>
-</table>
-<p class="note">どのメニューか迷うときは、申し込む前に hello.xoraworld@gmail.com（件名「自動化の相談」）へ、今の作業の手順を書いてお送りください。合うメニューをメールでお返事します（無料）。</p>
-<h2>進め方</h2>
-<ol>
-<li>申し込み（カード決済）のあと、今の作業の手順と対象ファイルの見本（個人情報は消したもの）をメールでお送りください</li>
-<li>作る内容と納品日をメールでお約束します。お受けできない内容だった場合は全額返金します</li>
-<li>お客様の共有ドライブ・ファイルの上で作り、動く状態と手順書をお渡しします</li>
-<li>納品から14日間は、こちらの不具合を無料で直します</li>
+<body class="has-sticky">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="hdr"><div class="wrap hdr__in">
+<a class="hdr__logo" href="../" aria-label="XORA トップへ"><img src="../assets/images/xora-logo.svg?v=9" alt="XORA" width="117" height="28"></a>
+<ul class="hdr__nav"><li><a href="../lp-seisaku/">LP制作</a></li><li><a href="../jidoka/" aria-current="page">業務の自動化</a></li><li><a href="../works/">制作例</a></li><li><a href="../shop/">テンプレート</a></li><li><a href="../contact.html">お問い合わせ</a></li></ul>
+<a class="btn btn--pay btn--sm hdr__cta" href="mailto:hello.xoraworld@gmail.com?subject=%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%AE%E7%9B%B8%E8%AB%87">メールで相談</a>
+<details class="hdr__menu"><summary>メニュー</summary><ul><li><a href="../lp-seisaku/">LP制作</a></li><li><a href="../jidoka/" aria-current="page">業務の自動化</a></li><li><a href="../works/">制作例</a></li><li><a href="../shop/">テンプレート</a></li><li><a href="../contact.html">お問い合わせ</a></li><li><a href="mailto:hello.xoraworld@gmail.com?subject=%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%AE%E7%9B%B8%E8%AB%87">メールで相談</a></li></ul></details>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap hero__grid">
+<div>
+<p class="eyebrow">SMALL AUTOMATION ／ GAS ・ EXCEL</p>
+<h1>毎月の転記・集計を、<br><em>¥10,000から</em>自動に。</h1>
+<p class="hero__lead">「転記」「集計」「帳票づくり」「通知」を、Googleスプレッドシート（Google Apps Script）か Excel で自動にして、動く状態でお渡しします。相談から納品まで、すべてメールです。</p>
+<div class="btn-row">
+<a class="btn btn--pay" href="#price">料金表を見る <span class="arrow">→</span></a>
+<a class="btn btn--ghost" href="mailto:hello.xoraworld@gmail.com?subject=%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%AE%E7%9B%B8%E8%AB%87">合うメニューを聞く（無料）</a>
+</div>
+<dl class="hero__facts">
+<div><dt>料金（税込）</dt><dd>¥10,000〜</dd></div>
+<div><dt>納品の目安</dt><dd>5〜10営業日</dd></div>
+<div><dt>無料修正</dt><dd>14日間</dd></div>
+</dl>
+<p class="hero__note">お受けできない内容だった場合は全額返金します。通話・ビデオ会議はしません。</p>
+</div>
+<div class="mock" aria-label="自動化の流れの図（数値は例）"><div class="mock__pc" style="padding:22px;background:#fff">
+<div style="display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;align-items:center;font-size:12px;color:#1A2233;text-align:center;font-weight:700">
+<div style="background:#EEF6F6;border-radius:10px;padding:14px 6px">フォーム<br>CSV</div><div style="color:#0B7C85">→</div>
+<div style="background:#0B7C85;color:#fff;border-radius:10px;padding:14px 6px">GAS<br>Excel</div><div style="color:#0B7C85">→</div>
+<div style="background:#FBF1DC;border-radius:10px;padding:14px 6px">集計表<br>PDF・通知</div></div>
+<div style="margin-top:16px;border:1px solid #E3E7EE;border-radius:8px;overflow:hidden;font-size:11px;color:#3D4759">
+<div style="display:grid;grid-template-columns:1.2fr 1fr 1fr;background:#F5F7FA;font-weight:700;padding:6px 10px"><span>取引先</span><span>今月</span><span>状態</span></div>
+<div style="display:grid;grid-template-columns:1.2fr 1fr 1fr;padding:6px 10px;border-top:1px solid #E3E7EE"><span>A商店（例）</span><span>¥128,000</span><span style="color:#0B7C85">PDF作成済</span></div>
+<div style="display:grid;grid-template-columns:1.2fr 1fr 1fr;padding:6px 10px;border-top:1px solid #E3E7EE"><span>B工業（例）</span><span>¥54,300</span><span style="color:#0B7C85">PDF作成済</span></div>
+<div style="display:grid;grid-template-columns:1.2fr 1fr 1fr;padding:6px 10px;border-top:1px solid #E3E7EE"><span>C食品（例）</span><span>¥9,800</span><span style="color:#8A5F10">送信待ち</span></div>
+</div></div><p class="mock__cap" style="bottom:-26px">※図の取引先・金額は説明用の例です</p></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">EXAMPLES</p><h2>自動にできる作業の例</h2></div>
+<div class="grid grid-4">
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 3v18"/></svg></div><h3>転記</h3><p class="small">フォームの回答や複数のシートを、1つの表へ自動でまとめる。</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></div><h3>集計</h3><p class="small">CSVを決まった形に整え、月ごと・取引先ごとに集計する。</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m14 6 4 4"/></svg></div><h3>帳票</h3><p class="small">請求書・報告書のPDFを、取引先ごとに一括で作る。</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><h3>通知</h3><p class="small">Gmail・Slack・LINE公式アカウントへ、決まった時刻に知らせる。</p></div>
+</div>
+</div></section>
+
+<section class="section section--soft" id="price"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">PRICE</p><h2>料金（税込・定額）</h2><p>どのメニューか迷うときは、申し込む前に今の作業の手順をメールでお送りください。合うメニューをお返事します（無料）。</p></div>
+<div class="plans"><div class="plan"><p class="plan__name">ベーシック</p><p class="plan__price">¥10,000<small>税込</small></p><p class="plan__meta">作業1つ・納品の目安 5営業日</p><ul><li>作業1つの自動化</li><li>例：フォームの回答を1つの表にまとめる</li><li>例：CSVを決まった形に整える</li><li>例：毎朝の定型メールの下書きを作る</li><li>納品後14日間の無料修正</li></ul><a class="btn btn--pay btn--block" href="https://buy.stripe.com/4gMbJ29E92g9glzbWA1Nu0p">ベーシックを申し込む</a></div><div class="plan plan--pick"><span class="plan__badge">迷ったらこれ</span><p class="plan__name">スタンダード</p><p class="plan__price">¥25,000<small>税込</small></p><p class="plan__meta">作業3つまで・納品の目安 7営業日</p><ul><li>作業3つまでの自動化</li><li>例：フォーム → 集計 → 通知</li><li>例：取引先ごとの請求書PDFを一括作成</li><li>手順書つき</li><li>納品後14日間の無料修正</li></ul><a class="btn btn--pay btn--block" href="https://buy.stripe.com/dRm4gA2bH3kdd9n7Gk1Nu0q">スタンダードを申し込む</a></div><div class="plan"><p class="plan__name">プレミアム</p><p class="plan__price">¥50,000<small>税込</small></p><p class="plan__meta">外部連携あり・納品の目安 10営業日</p><ul><li>外部サービスとの連携を含む自動化</li><li>例：Gmail・Googleカレンダー・Slack・LINE公式アカウントへの通知</li><li>毎日の自動実行</li><li>手順書つき</li><li>納品後14日間の無料修正</li></ul><a class="btn btn--pay btn--block" href="https://buy.stripe.com/eVq00k6rX081fhv4u81Nu0r">プレミアムを申し込む</a></div></div>
+<div class="tbl-scroll" style="margin-top:40px">
+<table class="tbl">
+<thead><tr><th scope="col">比べる項目</th><th scope="col">ベーシック</th><th scope="col">スタンダード</th><th scope="col">プレミアム</th></tr></thead>
+<tbody>
+<tr><th scope="row">料金（税込）</th><td>¥10,000</td><td>¥25,000</td><td>¥50,000</td></tr>
+<tr><th scope="row">自動にする作業</th><td>1つ</td><td>3つまで</td><td>外部連携を含む</td></tr>
+<tr><th scope="row">手順書</th><td>—</td><td>あり</td><td>あり</td></tr>
+<tr><th scope="row">毎日の自動実行</th><td>—</td><td>—</td><td>あり</td></tr>
+<tr><th scope="row">納品の目安</th><td>5営業日</td><td>7営業日</td><td>10営業日</td></tr>
+<tr><th scope="row">無料修正</th><td colspan="3">納品から14日間（こちらの不具合）</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">FLOW</p><h2>進め方（すべてメール）</h2></div>
+<ol class="steps">
+<li><h3>申し込み</h3><p>メニューを選んでカード決済します。</p></li>
+<li><h3>手順と見本を送る</h3><p>今の作業の手順と、対象ファイルの見本（個人情報は消したもの）をメールで。</p></li>
+<li><h3>内容と納品日の約束</h3><p>作る内容と納品日をメールでお約束します。お受けできない内容なら全額返金。</p></li>
+<li><h3>納品・14日間の修正</h3><p>お客様のドライブ・ファイルの上で作り、動く状態と手順書をお渡しします。</p></li>
 </ol>
-<h2>できないこと</h2>
-<ul>
+</div></section>
+
+<section class="section section--soft"><div class="wrap">
+<div class="grid grid-2">
+<div class="card"><h3>保守（月額・任意）</h3><p class="small">納品した仕組みの見守りと小さな直しを、月額で承ります（メール対応）。料金は納品時にメールでご案内します。</p></div>
+<div class="card"><h3>お受けできないこと</h3><ul class="check check--no small">
 <li>ログインや利用制限を回避する操作、規約で禁止されたサイトからのデータ収集、個人情報の収集</li>
 <li>官公署に出す書類（補助金・許認可など）の作成代行</li>
 <li>電話・ビデオ会議・訪問</li>
-</ul>
-<h2>保守（月額・任意）</h2>
-<p>納品した仕組みの見守りと小さな直しを、月額で承ります（メール対応）。料金は納品時にメールでご案内します。</p>
-<p class="note"><a href="tokushoho.html">特定商取引法に基づく表記</a> ／ お問い合わせ: hello.xoraworld@gmail.com（件名「自動化の相談」） ／ <a href="../shop/">商品一覧</a></p>
+</ul></div>
+</div>
+</div></section>
+
+<section class="section"><div class="wrap wrap--narrow">
+<div class="sec-head sec-head--center"><p class="eyebrow">FAQ</p><h2>よくある質問</h2></div>
+<div class="faq">
+<details><summary>Googleスプレッドシートと Excel、どちらで作りますか？</summary><div><p>今お使いのほうに合わせます。複数人で同時に使う・通知を送るといった用途なら、Googleスプレッドシート（GAS）をおすすめすることが多いです。</p></div></details>
+<details><summary>パスワードを渡す必要はありますか？</summary><div><p>ありません。お客様の共有ドライブやファイルに編集権限をいただく形で作業します。パスワードはメールで送らないでください。</p></div></details>
+<details><summary>個人情報が入ったファイルでも大丈夫ですか？</summary><div><p>見本は個人情報を消したものをお送りください。完成後、お客様の環境で実データを使っていただく形です。</p></div></details>
+<details><summary>動かなくなったら？</summary><div><p>納品から14日間は、こちらの不具合を無料で直します。その後は月額の保守（任意）でも承ります。</p></div></details>
+<details><summary>キャンセル・返金は？</summary><div><p>お受けできない内容と判断した場合は全額返金します。詳しくは<a href="tokushoho.html">特定商取引法に基づく表記</a>をご覧ください。</p></div></details>
+</div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="wrap">
+<div class="cta-band">
+<div><p class="eyebrow">CONTACT</p><h2>どのメニューか、メールで聞けます</h2><p style="margin-top:12px">hello.xoraworld@gmail.com（件名「自動化の相談」）へ、今の作業の手順を書いてお送りください。お返事は無料です。</p></div>
+<div class="btn-row"><a class="btn btn--pay btn--block" href="mailto:hello.xoraworld@gmail.com?subject=%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%AE%E7%9B%B8%E8%AB%87">メールで相談する（無料）</a><a class="btn btn--ghost btn--block" href="#price">料金表に戻る</a></div>
+</div>
+<p class="small muted" style="margin-top:24px"><a href="tokushoho.html">特定商取引法に基づく表記</a> ／ <a href="../lp-seisaku/">LP制作</a> ／ <a href="../shop/">商品一覧</a></p>
+</div></section>
 </main>
-<footer><div class="inner">© XORA</div></footer>
+<div class="sticky-cta"><a class="btn btn--pay" href="#price">料金と申し込み</a><a class="btn btn--ghost" href="mailto:hello.xoraworld@gmail.com?subject=%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%AE%E7%9B%B8%E8%AB%87" style="color:var(--c-primary)">メールで相談</a></div>
+<footer class="ftr"><div class="wrap">
+<div class="ftr__grid">
+<div><img src="../assets/images/xora-logo.svg?v=9" alt="XORA" width="117" height="28" loading="lazy">
+<p style="margin-top:16px">小さな会社のWebと手作業を、定額で。<br>やり取りはメールだけです（通話・ビデオ会議・訪問はしません）。</p>
+<p class="xs">運営: XORA（神﨑隆聖）</p></div>
+<div><h3>サービス</h3><ul>
+<li><a href="../lp-seisaku/">1ページのLP制作</a></li>
+<li><a href="../jidoka/">小さな業務の自動化</a></li>
+<li><a href="../shop/">業務テンプレート（Excel・Word）</a></li>
+<li><a href="../restore/">既存サイトの不具合修理</a></li>
+<li><a href="../works/">サンプル制作例</a></li>
+</ul></div>
+<div><h3>ご案内</h3><ul>
+<li><a href="tokushoho.html">特定商取引法に基づく表記</a></li>
+<li><a href="../contact.html">お問い合わせ（メール）</a></li>
+<li><a href="../shop/en/">Products in English</a></li>
+</ul></div>
+</div>
+<p class="ftr__copy">© XORA</p>
+</div></footer>
 </body>
 </html>
