@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>作業員名簿の書き方｜法令の記載事項・全建統一様式・期限管理のExcel式とチェックリスト — XORA</title>
+<meta name="description" content="作業員名簿は全建統一様式でなくてもよい？法令上の記載事項（建設業法施行規則第14条の2）、健診などの期限の根拠条文、Excelで期限を自動計算する式、提出前チェックリストを、国交省の案内と条文で確認してまとめました。">
+<link rel="canonical" href="https://helloxoraworld-lgtm.github.io/xora-site/guide/anzen-meibo/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="XORA">
+<meta property="og:title" content="作業員名簿の書き方｜法令の記載事項・全建統一様式・期限管理のExcel式とチェックリスト">
+<meta property="og:description" content="作業員名簿は全建統一様式でなくてもよい？法令上の記載事項（建設業法施行規則第14条の2）、健診などの期限の根拠条文、Excelで期限を自動計算する式、提出前チェックリストを、国交省の案内と条文で確認してまとめました。">
+<meta property="og:url" content="https://helloxoraworld-lgtm.github.io/xora-site/guide/anzen-meibo/">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="作業員名簿の書き方｜法令の記載事項・全建統一様式・期限管理のExcel式とチェックリスト">
+<meta name="twitter:description" content="作業員名簿は全建統一様式でなくてもよい？法令上の記載事項（建設業法施行規則第14条の2）、健診などの期限の根拠条文、Excelで期限を自動計算する式、提出前チェックリストを、国交省の案内と条文で確認してまとめました。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "作業員名簿の書き方｜法令の記載事項・全建統一様式・期限管理のExcel式とチェックリスト", "description": "作業員名簿は全建統一様式でなくてもよい？法令上の記載事項（建設業法施行規則第14条の2）、健診などの期限の根拠条文、Excelで期限を自動計算する式、提出前チェックリストを、国交省の案内と条文で確認してまとめました。", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "inLanguage": "ja", "mainEntityOfPage": "https://helloxoraworld-lgtm.github.io/xora-site/guide/anzen-meibo/", "author": {"@type": "Organization", "name": "XORA"}, "publisher": {"@type": "Organization", "name": "XORA"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "作業員名簿は全建統一様式第5号でなければいけませんか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。国土交通省は、施工体制台帳・再下請負通知書・施工体系図・作業員名簿について、法令上記載しなければならない事項が網羅されていれば作成例以外の様式を使ってよいとしています。ただし元請が様式や版を指定している場合は、それに従います。"}}, {"@type": "Question", "name": "作業員名簿に現住所・血液型・血圧は必須ですか？", "acceptedAnswer": {"@type": "Answer", "text": "建設業法施行規則第14条の2の記載事項（氏名・生年月日・年齢、職種、社会保険の加入等の状況、退職金共済の被共済者か否か、安全衛生教育の内容、資格）には含まれていません。元請から指定がある場合に記入します。"}}, {"@type": "Question", "name": "定期健康診断の周期は？", "acceptedAnswer": {"@type": "Answer", "text": "常時使用する労働者には、1年以内ごとに1回です（労働安全衛生規則第44条）。深夜業など同規則第13条第1項第3号の業務に常時従事する労働者は、配置替えの際と6月以内ごとに1回です（第45条）。"}}]}</script>
+<style>
+:root {
+  --xora-human: #D9A441;
+  --xora-white: #F3F0E8;
+  --xora-ai: #21C7C7;
+  --xora-obsidian: #03080F;
+  --xora-text-strong: rgba(243, 240, 232, 0.96);
+  --xora-text-body: rgba(243, 240, 232, 0.78);
+  --xora-text-muted: rgba(243, 240, 232, 0.56);
+  --xora-border: rgba(243, 240, 232, 0.18);
+  --font-sans: -apple-system, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--xora-obsidian);
+  color: var(--xora-text-body);
+  font-family: var(--font-sans);
+  line-height: 1.7;
+  min-height: 100vh;
+}
+a { color: var(--xora-ai); text-decoration: none; }
+a:hover { text-decoration: underline; }
+header {
+  border-bottom: 1px solid rgba(243, 240, 232, 0.08);
+  padding: 20px 24px;
+}
+header .inner, main, footer .inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.brand {
+  color: var(--xora-white);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+.brand:hover { text-decoration: none; color: var(--xora-white); }
+main { padding: 48px 24px 80px; }
+.eyebrow {
+  color: var(--xora-human);
+  letter-spacing: 0.14em;
+  font-size: 12px;
+  margin: 0 0 16px;
+}
+h1 {
+  color: var(--xora-text-strong);
+  font-size: clamp(1.6rem, 4vw, 2.15rem);
+  line-height: 1.35;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+.lead { font-size: 1.05rem; margin: 0 0 28px; }
+.cta {
+  display: inline-block;
+  background: var(--xora-human);
+  color: #160e00;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 2px;
+  text-decoration: none;
+}
+.cta:hover { text-decoration: none; filter: brightness(1.05); }
+.note { color: var(--xora-text-muted); font-size: 0.9rem; margin: 12px 0 0; }
+section { margin-top: 56px; }
+h2 {
+  color: var(--xora-text-strong);
+  font-size: 1.2rem;
+  margin: 0 0 16px;
+  font-weight: 600;
+}
+ul { margin: 0; padding: 0 0 0 1.15em; }
+li { margin: 0 0 8px; }
+.price {
+  border: 1px solid var(--xora-border);
+  padding: 20px 22px;
+  margin: 0 0 16px;
+}
+.price strong {
+  display: block;
+  color: var(--xora-text-strong);
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+.disclaimer {
+  border-top: 1px solid var(--xora-border);
+  margin-top: 64px;
+  padding-top: 24px;
+  color: var(--xora-text-muted);
+  font-size: 0.88rem;
+}
+footer {
+  border-top: 1px solid rgba(243, 240, 232, 0.08);
+  padding: 24px;
+  color: var(--xora-text-muted);
+  font-size: 0.88rem;
+}
+footer a { color: var(--xora-text-body); }
+
+.price{color:var(--xora-white);font-size:1.6rem;font-weight:700}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:700;margin:6px 8px 6px 0}
+.btn-pay{background:var(--xora-human);color:#03080F}
+.btn-pay[aria-disabled=true]{background:#555;color:#ddd;cursor:not-allowed}
+.btn-free{border:1px solid var(--xora-ai);color:var(--xora-ai)}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{border-bottom:1px solid var(--xora-border);padding:.6em .5em;text-align:left;vertical-align:top}
+th{color:var(--xora-text-strong);font-weight:600}
+.note{color:var(--xora-text-muted);font-size:.9rem}
+h2{color:var(--xora-text-strong);font-size:1.2rem;margin-top:2.2em}
+.toc{border:1px solid var(--xora-border);padding:14px 20px;margin:24px 0}
+.toc ol{margin:0;padding-left:1.3em}
+.callout{border-left:3px solid var(--xora-human);padding:10px 16px;margin:18px 0;background:rgba(217,164,65,.07)}
+.formula{font-family:ui-monospace,Consolas,monospace;background:rgba(243,240,232,.06);padding:10px 14px;margin:12px 0;overflow-x:auto;font-size:.92rem;line-height:1.6}
+.src li{font-size:.9rem;word-break:break-all}
+.crumb{font-size:.85rem;color:var(--xora-text-muted);margin:0 0 12px}
+h3{color:var(--xora-text-strong);font-size:1.05rem;margin:1.6em 0 .5em}
+.cta-box{border:1px solid var(--xora-border);padding:20px 22px;margin:40px 0}
+.cta-box .btn{margin-top:10px}
+</style>
+</head>
+<body>
+<header><div class="inner"><a class="brand" href="../../">XORA</a></div></header>
+<main>
+<p class="crumb"><a href="../../">XORA</a> ／ ガイド</p>
+<p class="eyebrow">SAFETY DOCUMENT GUIDE</p>
+<h1>作業員名簿の書き方｜法令の記載事項・全建統一様式・期限管理のExcel式とチェックリスト</h1>
+<p class="note">最終確認日：2026年12月2日（下の「確認した一次資料」の記載と照合）／ 作成：XORA</p>
+
+<p class="lead">作業員名簿は、「法律で決まっている記載事項」と「全建統一様式の欄」と「元請が追加で求める欄」が混ざっているので、毎回迷いがちです。この記事は、国土交通省の案内と条文（e-Gov法令検索）を開いて確かめた内容で、記載項目の整理、期限の管理方法、提出前のチェックリストをまとめました。</p>
+<div class="toc"><strong>目次</strong><ol>
+<li><a href="#a">結論：法令・様式・元請指定の3層</a></li>
+<li><a href="#b">法令上の記載事項（建設業法施行規則第14条の2）</a></li>
+<li><a href="#c">期限を管理する項目と根拠条文</a></li>
+<li><a href="#d">Excelで期限を自動計算する式</a></li>
+<li><a href="#e">提出前チェックリスト</a></li>
+<li><a href="#f">グリーンファイル問題の最新動向</a></li>
+<li><a href="#g">確認した一次資料</a></li>
+</ol></div>
+
+<h2 id="a">1. 結論：法令・様式・元請指定の3層</h2>
+<ol>
+<li><strong>法令</strong>が求めるのは、施工体制台帳に記載する「建設工事に従事する者」の事項です（下の2）。作業員名簿は、この事項を現場で集める書類として使われます。</li>
+<li><strong>様式</strong>：国土交通省は「作業員名簿（作成例）」を公開しており、法令上記載しなければならない事項が網羅されていれば、作成例以外の様式を使ってもよいとしています。実務では全建統一様式第5号が広く使われていますが、これは法令が定めた様式ではありません。</li>
+<li><strong>発注者・元請の指定</strong>：様式・版・追加の欄（健診日、血液型、緊急連絡先など）を指定される場合があります。国土交通省は、法令以外の項目も含めて記載するよう指示があった場合は、発注者とよく協議するよう案内しています。実務上は、提出先の指定が優先です。</li>
+</ol>
+
+<h2 id="b">2. 法令上の記載事項（建設業法施行規則第14条の2）</h2>
+<p>施行規則第14条の2第1項第2号チ・第4号チは、建設工事に従事する者について、次の事項を施工体制台帳に記載するよう定めています（（6）は本人が希望しない場合を除く）。</p>
+<table>
+<tr><th>（1）</th><td>氏名、生年月日及び年齢</td></tr>
+<tr><th>（2）</th><td>職種</td></tr>
+<tr><th>（3）</th><td>医療保険（健康保険法・国民健康保険法）、年金（国民年金法・厚生年金保険法）、雇用保険の加入等の状況</td></tr>
+<tr><th>（4）</th><td>中小企業退職金共済法の被共済者に該当するか否か</td></tr>
+<tr><th>（5）</th><td>安全衛生に関する教育を受けているときは、その内容</td></tr>
+<tr><th>（6）</th><td>建設工事に係る知識及び技術又は技能に関する資格</td></tr>
+</table>
+<p>このほか、同条第1項第2号リ・第4号リは、一号特定技能外国人と外国人技能実習生の従事の状況の記載も定めています。</p>
+<div class="callout">現住所・血液型・血圧・緊急連絡先・健康診断の受診日は、上の条文の記載事項には出てきません。様式や元請の指定があるときに書く欄です。また、保険証の番号や基礎年金番号などの番号は、条文が求める記載事項ではありません（加入「状況」を書きます）。</div>
+
+<h2 id="c">3. 期限を管理する項目と根拠条文</h2>
+<table>
+<tr><th>項目</th><th>周期・ルール</th><th>根拠</th></tr>
+<tr><td>定期健康診断</td><td>常時使用する労働者に、1年以内ごとに1回</td><td>労働安全衛生規則 第44条</td></tr>
+<tr><td>特定業務従事者の健康診断</td><td>第13条第1項第3号の業務に常時従事する労働者に、配置替えの際と6月以内ごとに1回</td><td>同規則 第45条</td></tr>
+<tr><td>有機溶剤業務の健康診断</td><td>屋内作業場等の有機溶剤業務に常時従事する労働者に、雇入れの際・配置替えの際・その後6月以内ごとに1回</td><td>有機溶剤中毒予防規則 第29条</td></tr>
+<tr><td>雇入れ時等の安全衛生教育</td><td>労働者を雇い入れたとき、作業内容を変更したときに、遅滞なく実施</td><td>労働安全衛生規則 第35条</td></tr>
+<tr><td>18歳未満の就業制限</td><td>満18歳に満たない者には、危険有害業務の就業制限がある</td><td>労働基準法 第62条（業務の範囲は厚生労働省令で定める）</td></tr>
+</table>
+<p>どの業務が「特定業務」「有機溶剤業務」に当たるかは、作業内容によって決まります。自己判断で省略せず、安全衛生管理者・産業医・所轄の労働基準監督署に確認してください。</p>
+
+<h2 id="d">4. Excelで期限を自動計算する式</h2>
+<p>期限そのものではなく、<strong>受診日・取得日</strong>を入れて、期限は計算で出すのがおすすめです（セルの場所は例です）。</p>
+<div class="formula">年齢（基準日 $B$1 時点）　　：=DATEDIF(C5,$B$1,"Y")<br>
+次回の定期健診の目安　　　：=EDATE(F5,12)　（受診日から1年後）<br>
+6か月周期の目安（特殊健診）：=EDATE(G5,6)<br>
+状態　　　　　　　　　　　：=IF(H5="","",IF(H5&lt;$B$1,"期限切れ",IF(H5-$B$1&lt;=60,"60日以内","OK")))<br>
+18歳未満の確認　　　　　　：=IF(DATEDIF(C5,$B$1,"Y")&lt;18,"18歳未満","")</div>
+<p>条件付き書式で、状態が「期限切れ」なら赤、「60日以内」なら黄色にすると、入場前に一覧で見つけられます。年齢と経験年数は、作った日ではなく<strong>提出日（基準日）</strong>で計算する式にしておくと、古い名簿を出して年齢がずれる、というミスを防げます。</p>
+
+<h2 id="e">5. 提出前チェックリスト</h2>
+<ul>
+<li>健康保険・年金・雇用保険の3つが、全員分入っている（一人親方・事業主は元請の指定の書き方に従う）</li>
+<li>生年月日と年齢が合っている（年齢は提出日で計算）</li>
+<li>18歳未満の人の担当作業が、就業制限に当たらない</li>
+<li>作業に必要な資格・特別教育を持つ人がそろっている。資格証・修了証の名称と有効期限が名簿と一致している</li>
+<li>雇入れ時教育の実施日が入っている</li>
+<li>新しく入る人の入場年月日・受入教育の実施日を、入場前後に更新している</li>
+<li>提出先（元請）が指定する様式・版・追加の欄に合っている（押印欄の有無なども確認）</li>
+<li>外国人の作業員がいる場合、特定技能・技能実習の従事の状況の記載が必要かを確認した</li>
+<li>名簿は個人情報なので、元請に提出する目的を本人に伝え、必要な範囲だけを記載している</li>
+<li>作成日を更新し、差し替え前の版を保管している</li>
+</ul>
+
+<h2 id="f">6. グリーンファイル問題の最新動向</h2>
+<p>建通新聞（2026年11月25日）によると、同日の衆議院国土交通委員会で、国土交通大臣が、元請ごとに書式やシステムが異なり同じ作業員でも現場ごとに入力し直す手間が生じている点について、厚生労働省も参加する「協議の場」を国土交通省が設ける考えを示しました。日刊建設工業新聞（2026年11月26日）も同趣旨を報じています。同紙によれば、作業員名簿のような建設業法関係のデータはCCUSの技能者情報と民間システムの連携が進んでいる一方、労働安全衛生法関係のデータ（健診など）はCCUSに登録されておらず、協議の場の議論課題とされています。協議の場はこれから設置される段階です。当面は、自社で元データを1か所に整えておくのが現実的です。</p>
+<h2>よくある質問</h2><h3>作業員名簿は全建統一様式第5号でなければいけませんか？</h3><p>いいえ。国土交通省は、施工体制台帳・再下請負通知書・施工体系図・作業員名簿について、法令上記載しなければならない事項が網羅されていれば作成例以外の様式を使ってよいとしています。ただし元請が様式や版を指定している場合は、それに従います。</p><h3>作業員名簿に現住所・血液型・血圧は必須ですか？</h3><p>建設業法施行規則第14条の2の記載事項（氏名・生年月日・年齢、職種、社会保険の加入等の状況、退職金共済の被共済者か否か、安全衛生教育の内容、資格）には含まれていません。元請から指定がある場合に記入します。</p><h3>定期健康診断の周期は？</h3><p>常時使用する労働者には、1年以内ごとに1回です（労働安全衛生規則第44条）。深夜業など同規則第13条第1項第3号の業務に常時従事する労働者は、配置替えの際と6月以内ごとに1回です（第45条）。</p>
+<h2 id="g">確認した一次資料</h2>
+<ul class="src">
+<li>国土交通省「施工体制台帳、施工体系図等」（作業員名簿の作成例・留意事項） <a href="https://www.mlit.go.jp/totikensangyo/const/1_6_bt_000191.html">https://www.mlit.go.jp/totikensangyo/const/1_6_bt_000191.html</a></li>
+<li>建設業法施行規則 第14条の2（e-Gov法令検索） <a href="https://laws.e-gov.go.jp/law/324M50004000014">https://laws.e-gov.go.jp/law/324M50004000014</a></li>
+<li>労働安全衛生規則 第35条・第44条・第45条（e-Gov法令検索） <a href="https://laws.e-gov.go.jp/law/347M50002000032">https://laws.e-gov.go.jp/law/347M50002000032</a></li>
+<li>有機溶剤中毒予防規則 第29条（e-Gov法令検索） <a href="https://laws.e-gov.go.jp/law/347M50002000036">https://laws.e-gov.go.jp/law/347M50002000036</a></li>
+<li>労働基準法 第62条（e-Gov法令検索） <a href="https://laws.e-gov.go.jp/law/322AC0000000049">https://laws.e-gov.go.jp/law/322AC0000000049</a></li>
+<li>日刊建設工業新聞「国交省／厚労省らと協議の場設置へ／現場安全書類の事務負担軽減」2026年11月26日 <a href="https://www.decn.co.jp/?p=189872">https://www.decn.co.jp/?p=189872</a></li>
+<li>建通新聞「安全書類の作成負担軽減 厚労省・関係者と『協議の場』」2026年11月25日 <a href="https://digital.kentsu.co.jp/articles/artcl_rglr/01M88FS43C8ENQQ8T7N5AXTWWV">https://digital.kentsu.co.jp/articles/artcl_rglr/01M88FS43C8ENQQ8T7N5AXTWWV</a></li>
+</ul>
+<p class="note">法令は改正されます。実際の運用は元請・所轄の労働基準監督署の指示に従ってください。</p>
+
+<div class="cta-box">
+<strong style="color:var(--xora-text-strong)">作業員名簿・期限管理オートシート（Excel）</strong>
+<p>作業員を1人1行で入れると、年齢・経験年数・健診の期限・資格の有効期限を自動計算し、期限切れは赤・60日以内は黄色で出るExcel（買い切り¥7,980・マクロなし）。体験版は無料です。元請の指定様式がある場合はそちらが優先です。</p>
+<a class="btn btn-free" href="../../anzen-meibo/">商品ページ・無料の体験版を見る</a>
+</div>
+<p class="note">このページは一般的な情報提供です。個別の事案は、指定権者・元請・所管の行政庁・社会保険労務士などの専門家にご確認ください。</p>
+</main>
+<footer><div class="inner"><a href="../../">XORA トップ</a> ／ <a href="../../shop/">商品一覧</a> ／ © XORA</div></footer>
+</body>
+</html>
