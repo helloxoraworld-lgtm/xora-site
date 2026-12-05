@@ -4,22 +4,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>処遇改善加算 年間管理シート（介護・Excel）｜加算額以上を配れているか年度途中で確認 — XORA</title>
-<meta name="description" content="処遇改善加算の加算額と、職員ごとの賃金改善額・法定福利費の増加分を入れると、加算額以上の改善ができているか、月額賃金改善要件の目安を満たすかを年度の途中で確認できるExcel。買い切り¥4,980（税込）。">
+<meta name="description" content="処遇改善加算の加算額を月ごとに入力し、職員ごとの月額改善と賞与を集計すると、入力値で加算額以上を配れているかの目安を表示するExcel。サンプルの記入例付き。買い切り¥4,980（税込）。">
 <link rel="canonical" href="https://helloxoraworld-lgtm.github.io/xora-site/shogu-kaizen/">
 <meta property="og:type" content="product">
 <meta property="og:site_name" content="XORA">
 <meta property="og:title" content="処遇改善加算 年間管理シート">
 <meta property="og:url" content="https://helloxoraworld-lgtm.github.io/xora-site/shogu-kaizen/">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:description" content="処遇改善加算の加算額と、職員ごとの賃金改善額・法定福利費の増加分を入れると、加算額以上の改善ができているか、月額賃金改善要件の目安を満たすかを年度の途中で確認できるExcel。買い切り¥4,980（税込）。">
+<meta property="og:description" content="処遇改善加算の加算額を月ごとに入力し、職員ごとの月額改善と賞与を集計すると、入力値で加算額以上を配れているかの目安を表示するExcel。サンプルの記入例付き。買い切り¥4,980（税込）。">
 <meta property="og:image" content="https://helloxoraworld-lgtm.github.io/xora-site/shogu-kaizen/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="処遇改善加算 年間管理シート">
-<meta name="twitter:description" content="処遇改善加算の加算額と、職員ごとの賃金改善額・法定福利費の増加分を入れると、加算額以上の改善ができているか、月額賃金改善要件の目安を満たすかを年度の途中で確認できるExcel。買い切り¥4,980（税込）。">
+<meta name="twitter:description" content="処遇改善加算の加算額を月ごとに入力し、職員ごとの月額改善と賞与を集計すると、入力値で加算額以上を配れているかの目安を表示するExcel。サンプルの記入例付き。買い切り¥4,980（税込）。">
 <meta name="twitter:image" content="https://helloxoraworld-lgtm.github.io/xora-site/shogu-kaizen/og.png">
-<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "Product", "name": "処遇改善加算 年間管理シート", "description": "処遇改善加算の加算額と、職員ごとの賃金改善額・法定福利費の増加分を入れると、加算額以上の改善ができているか、月額賃金改善要件の目安を満たすかを年度の途中で確認できるExcel。買い切り¥4,980（税込）。", "image": "https://helloxoraworld-lgtm.github.io/xora-site/shogu-kaizen/og.png", "url": "https://helloxoraworld-lgtm.github.io/xora-site/shogu-kaizen/", "brand": {"@type": "Brand", "name": "XORA"}, "offers": {"@type": "Offer", "price": "4980", "priceCurrency": "JPY", "url": "https://helloxoraworld-lgtm.github.io/xora-site/shogu-kaizen/", "seller": {"@type": "Organization", "name": "XORA"}, "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "Product", "name": "処遇改善加算 年間管理シート", "description": "処遇改善加算の加算額を月ごとに入力し、職員ごとの月額改善と賞与を集計すると、入力値で加算額以上を配れているかの目安を表示するExcel。サンプルの記入例付き。買い切り¥4,980（税込）。", "image": "https://helloxoraworld-lgtm.github.io/xora-site/shogu-kaizen/og.png", "url": "https://helloxoraworld-lgtm.github.io/xora-site/shogu-kaizen/", "brand": {"@type": "Brand", "name": "XORA"}, "offers": {"@type": "Offer", "price": "4980", "priceCurrency": "JPY", "url": "https://helloxoraworld-lgtm.github.io/xora-site/shogu-kaizen/", "seller": {"@type": "Organization", "name": "XORA"}, "availability": "https://schema.org/InStock"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" media="print" onload="this.media='all'">
@@ -28,6 +28,23 @@
 <link rel="stylesheet" href="../assets/css/legacy.css?v=1">
 <meta name="theme-color" content="#0B1424">
 <link rel="icon" href="../assets/images/xora-symbol.svg?v=10" type="image/svg+xml">
+<style>
+/* Hero screenshot must not be cropped by the shared 4/3 cover rule. */
+.lg-fig--sheet img{
+  width:100%;
+  height:auto;
+  aspect-ratio:auto;
+  object-fit:contain;
+  object-position:center;
+  background:#fff;
+  border-radius:var(--r-lg);
+  box-shadow:0 24px 50px rgba(0,0,0,.45);
+  display:block;
+}
+@media (max-width:900px){
+  .lg-fig--sheet img{ aspect-ratio:auto; object-fit:contain; }
+}
+</style>
 </head>
 <body class="lg">
 <a class="skip" href="#main">本文へ移動</a>
@@ -42,32 +59,33 @@
 
 <p class="eyebrow">CARE PAYROLL CHECK</p>
 <h1>処遇改善加算 年間管理シート<br>「加算額以上を配れているか」を年度の途中で確認</h1>
-<p>国保連の通知の加算額を月ごとに入れ、職員ごとの月額の改善額（基本給・毎月の手当）と賞与・一時金を入れると、<strong>法定福利費の増加分を含めた賃金改善の合計が加算額以上か</strong>、<strong>加算Ⅳ相当額の2分の1以上を月額の改善にあてているか（目安）</strong>が自動で判定されます。実績報告の前に過不足に気づけます。</p>
+<p>国保連の通知の加算額を月ごとに入れ、職員ごとの月額の改善額（基本給・毎月の手当）と賞与・一時金を入れると、<strong>入力値で、加算額以上を配れているかの目安を表示</strong>します。サンプル入力済みの記入例付きです。実績報告の前に、入力済みの月までの過不足の目安を確認できます。</p>
 <p class="price">買い切り ¥4,980（税込）</p>
 <p>
-<a class="btn btn-pay" id="buy" href="https://buy.stripe.com/6oUbJ2bMh9IBglz9Os1Nu0h" aria-disabled="false" onclick="if(this.getAttribute('aria-disabled')==='true'){event.preventDefault();alert('決済の受付は準備中です。体験版はいま無料でダウンロードできます。');}">購入する（カード決済）</a>
+<a class="btn btn-pay" id="buy" href="https://buy.stripe.com/6oUbJ2bMh9IBglz9Os1Nu0h">購入する（カード決済）</a>
 <a class="btn btn-free" href="shogu_kaizen_sheet_trial.zip" download>体験版を無料ダウンロード</a>
 </p>
 <p class="note">カード決済（Stripe）です。決済完了画面に製品版のダウンロード先とファイルを開くパスワードが表示されます。体験版は職員3人まで、計算は製品版と同じです。</p>
 <p class="note" id="last-checked">最終確認日：2026年12月1日（厚生労働省の令和8年度の通知と照合しました。出典URLは下の「ご注意」と製品のREADMEに記載）</p>
 
-</div><figure class="lg-fig"><img src="../assets/images/photos/teacup-1200.webp" srcset="../assets/images/photos/teacup-640.webp 640w, ../assets/images/photos/teacup-1200.webp 1200w" sizes="(max-width:900px) 92vw, 40vw" width="1200" height="900" alt="ノートパソコンとティーカップ（イメージ写真）" fetchpriority="high" decoding="async"><figcaption>写真：Wikimedia Commons（CC0・パブリックドメイン）のイメージ写真です。<a href="../credits.html">出典</a></figcaption></figure></div></section>
+</div><figure class="lg-fig lg-fig--sheet"><img src="taikenban-hantei.png" width="1586" height="615" alt="体験版の判定シート。サンプル入力では、加算額合計659,000円に対し、法定福利費を含む賃金改善の合計は609,922円で、入力値による加算額以上を配れているかの目安として「不足」と不足額が表示されています。" fetchpriority="high" decoding="async"><figcaption>体験版の判定シート（サンプル入力済み）。実物のファイルを書き出した画面です。体験版は職員3人まで、計算は製品版と同じです。</figcaption></figure></div></section>
 <div class="section"><div class="wrap lg-body">
 <h2>できること</h2>
 <table>
-<tr><th>設定</th><td>サービスと区分を選ぶと、厚生労働省の通知の加算率と加算Ⅳの率が自動で入ります（令和8年4・5月はⅠ〜Ⅳ、6月以降はⅠイ・Ⅰロ・Ⅱイ・Ⅱロ・Ⅲ・Ⅳの6区分。6月から対象になった訪問看護・訪問リハビリテーション・居宅介護支援なども収録）。率は手入力で上書きも可。法定福利費の事業主負担率（健保・介護・厚年・拠出金・雇用・労災）は入力式</td></tr>
-<tr><th>加算額</th><td>4月〜3月のサービス提供月ごとに加算額を入力。4・5月と6月以降で率を切り替えて加算Ⅳ相当額を自動計算</td></tr>
-<tr><th>職員</th><td>職員ごとの加入状況・年齢（介護保険料の判定）・月ごとの改善額・賞与・一時金。法定福利費の増加分を自動で概算。製品版は100人まで</td></tr>
-<tr><th>判定</th><td>①賃金改善（法定福利費を含む）≧加算額、②月額賃金改善要件の目安、それぞれ OK／不足 と不足額。月額賃金改善要件がないサービス（訪問看護など）は②を「対象外」と表示</td></tr>
+<tr><th>月ごとの追跡</th><td>4月〜3月のサービス提供月ごとに、国保連の通知の加算額を入力できます</td></tr>
+<tr><th>職員別の集計</th><td>職員ごとの月額改善（基本給・毎月の手当）と賞与・一時金を集計します。法定福利費の増加分の概算も含みます。製品版は100人まで</td></tr>
+<tr><th>目安の表示</th><td>入力値で、加算額以上を配れているかの目安を表示します</td></tr>
+<tr><th>記入例</th><td>サンプル入力済みの記入例が入っています。体験版でも同じ記入例を確認できます</td></tr>
 </table>
 <h2>関連ガイド・関連商品</h2>
-<p><a href="../guide/shogu-kaizen/">処遇改善加算の実績報告書の書き方（期限・4つの判定・不足時の一時金の計算）</a></p>
+<p><a href="../guide/shogu-kaizen/">処遇改善加算の実績報告書の書き方（期限・不足時の一時金の計算）</a></p>
 <p>実績報告書の前年度比較と、足りないときの一時金の逆算に絞った<a href="../shogu-jisseki/">処遇改善加算 実績報告 前年度比較・一時金逆算チェックシート（¥3,980）</a>もあります。</p>
 <h2>動作環境・ご注意</h2>
 <ul>
 <li>Excel 2016以降（Windows／Mac）・Googleスプレッドシート。マクロ不使用。データは外部に送信されません</li>
-<li>加算率・区分・要件は改定で変わります（令和8年度は4・5月と6月以降で区分と率が変わります）。最新の通知・実績報告書の様式で最終確認してください。判定は目安です</li>
+<li>加算率・区分・要件は改定で変わります（令和8年度は4・5月と6月以降で区分と率が変わります）。最新の通知・実績報告書の様式で最終確認してください。表示は入力値による目安です</li>
 <li>法定福利費は年間の改善額×事業主負担率の概算です</li>
+<li>社労士ではありません。最終確認はご自身または自治体でお願いします</li>
 <li>出典: 厚生労働省「介護職員等処遇改善加算に関する基本的考え方並びに事務処理手順及び様式例の提示について（令和8年度分）」 https://www.mhlw.go.jp/shogu-kaizen/download/6_tsuuchi_kihontekikangaekata_jimushoritejun.pdf ／ 同「介護職員の処遇改善」 https://www.mhlw.go.jp/shogu-kaizen/</li>
 <li>デジタル商品のため、お客様都合の返品はできません。ファイルの不具合で直せない場合は全額返金します</li>
 <li>ご購入者の事業者内で利用できます。再配布・転売はできません</li>
